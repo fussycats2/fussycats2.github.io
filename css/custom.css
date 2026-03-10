@@ -96,6 +96,10 @@ section {
   transition: 0.3s;
 }
 
+.projects-container{
+  max-width: 1400px;
+}
+
 .project-card .card-body {
   position: relative;
   z-index: 1;
