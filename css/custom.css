@@ -285,3 +285,12 @@ section {
   background: #0dcaf0;
   color: #000;
 }
+
+.send-btn{
+  transition: all 0.25s ease;
+}
+
+.send-btn:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13,202,240,0.35);
+}
