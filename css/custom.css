@@ -1,0 +1,287 @@
+html {
+  scroll-behavior: smooth;
+}
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  color: #0dcaf0 !important;
+}
+
+.name-btn {
+  position: relative;
+  overflow: hidden;
+  transition: width 0.3s;
+  width: 110px;
+  padding: 0.5rem 1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.name-btn:hover {
+  width: 230px;
+}
+
+.name-btn span {
+  transition: transform 0.3s;
+  display: inline-block;
+}
+
+.name-btn::after {
+  font-family: "bootstrap-icons";
+  content: "\f3ed  github.com/fussycats2";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 200%);
+  transition: transform 0.3s;
+  white-space: nowrap;
+}
+
+.name-btn:hover span {
+  transform: translateY(-200%);
+}
+
+.name-btn:hover::after {
+  transform: translate(-50%, -50%);
+}
+
+:root {
+  --nav-h: 70px;
+}
+
+header,
+section {
+  min-height: 100svh;
+  scroll-margin-top: var(--nav-h);
+}
+
+#projects {
+  padding-top: 120px !important;
+}
+
+.project-title {
+  display: inline-block;
+  border-bottom: 2px solid #0dcaf0;
+  padding-bottom: 4px;
+}
+
+.project1 {
+  background-image: url("https://cdn.sisajournal.com/news/photo/202104/216292_124141_2838.png");
+}
+
+.project2 {
+  background-image: url("https://cdn.renault.co.kr/ko/resource/img/main/img_banner_filante.webp");
+}
+
+.project3 {
+  background-image: url("http://www.deoksin.com/img/01/sub1_02_2018.jpg");
+}
+
+.project-card {
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  transition: 0.3s;
+}
+
+.project-card .card-body {
+  position: relative;
+  z-index: 1;
+}
+
+.project-card .btn {
+  margin-top: auto;
+}
+
+.project-card:hover::before {
+  background: rgba(0,0,0,0.4);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.about-info i {
+  color: #0dcaf0;
+  margin-right: 6px;
+}
+
+.footer {
+  background: #0f1113;
+}
+
+.footer-link {
+  color: #0dcaf0;
+  font-size: 1.3rem;
+  transition: 0.25s;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  transform: scale(1.2);
+}
+
+::placeholder {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.contact-form {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-form label {
+  color: rgba(255,255,255,0.7);
+}
+
+.contact-form p {
+  line-height: 1.7;
+}
+
+.contact-form:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.contact-form .form-control {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid rgba(255,255,255,0.4);
+  border-radius: 0;
+  color: white;
+  box-shadow: none;
+}
+
+.input-group-custom label {
+  color: rgba(255,255,255,0.7);
+  transition: color 0.2s;
+}
+
+.input-group-custom:focus-within label {
+  color: #0dcaf0;
+}
+
+.contact-form .form-control:focus {
+  background: transparent;
+  border-bottom: 2px solid #0dcaf0;
+  box-shadow: none;
+  color: white;
+}
+
+.contact-form .form-control::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.floating-panel{
+  display:none;
+}
+
+/* 데스크탑에서만 표시 */
+
+@media (min-width: 992px){
+
+  .floating-panel{
+    display:block;
+    position:fixed;
+    right:40px;
+    top:100px;
+    width:200px;
+    padding:18px;
+
+    background: rgba(40,40,40,0.35);
+    border:1px solid var(--bs-info);
+    border-radius:10px;
+
+    backdrop-filter: blur(6px);
+    z-index:999;
+
+    animation: floatBox 3s ease-in-out infinite;
+  }
+    .floating-panel:hover {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes floatBox {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.text-desc{
+  color:#d1d1d1;
+  line-height:1.7;
+  font-size:0.95rem;
+}
+
+.about-card {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  min-height: 450px;
+  max-width:750px;
+  color: #fff;
+
+  transition: transform 0.4s ease;
+}
+
+.about-card:hover {
+  transform: scale(1.03);
+}
+
+.about-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("https://t4.ftcdn.net/jpg/03/55/79/13/360_F_355791395_XnfzonaaNKrH0aYlDktgg9knvx84D5Ga.jpg");
+  background-size: cover;
+  background-position: center;
+
+  filter: brightness(30%);
+  transition: filter 0.4s ease;
+  z-index: 0;
+}
+
+.about-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+.about-card:hover::before {
+  filter: brightness(70%);
+}
+
+.about-card p,
+.about-card ul,
+.about-card li {
+  position: relative;
+  z-index: 2;
+}
+
+::selection {
+  background: #0dcaf0;
+  color: #000;
+}
